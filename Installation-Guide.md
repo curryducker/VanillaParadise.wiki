@@ -1,4 +1,4 @@
-Welcome to the VanillaParadise wiki! (WIP)
+Vanilla Paradise Installation Guide
 ## **Client Installation**
 
 * Download the modpack from [CurseForge](https://www.curseforge.com/minecraft/modpacks/vanillaparadise) and install it using a compatible launcher, be sure to use Java 8.
