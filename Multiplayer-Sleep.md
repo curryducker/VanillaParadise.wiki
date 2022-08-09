@@ -1,0 +1,4 @@
+If you want to use multiplayer sleep on your server, you do need another mod or datapack. Quark has the ability to turn this on.
+- First you have to shutdown your minecraft server, /reload won't work as quark will reset all it settings if you change the config file while your server is running. (at least that happened to me)
+- Then, just edit the "quark-common.toml" file in the config folder and set "Percent Req" underneath tweaks.improved_sleeping to something small like "0.1" (0.1 is 10% of all players, so if you only play with a few friends it should be enough.)
+- Save the file and start your server again, now only one player on the server should be required to sleep!
